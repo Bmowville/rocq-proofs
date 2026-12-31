@@ -1,5 +1,7 @@
 # Three proof projects in Rocq (Coq)
 
+[![Rocq proofs](https://github.com/Bmowville/rocq-proofs/actions/workflows/proofs.yml/badge.svg?branch=main)](https://github.com/Bmowville/rocq-proofs/actions/workflows/proofs.yml)
+
 These examples cover stable sorting, the Euclidean algorithm and sums of
 consecutive numbers. Rocq checks 13 theorems, 3 supporting lemmas and 5 examples.
 
